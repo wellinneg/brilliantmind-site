@@ -21,7 +21,11 @@ export function aviso(texto) {
   setTimeout(() => t.remove(), 3500);
 }
 
-export function navegar(rota) { location.hash = rota; }
+// Se já está nesse endereço (ex.: a configuração aparece em #/hoje), o navegador não avisa a troca: força a tela de novo.
+export function navegar(rota) {
+  if (location.hash === rota) dispatchEvent(new HashChangeEvent('hashchange'));
+  else location.hash = rota;
+}
 
 export function campoFoto(rotulo, jaTem, aoEscolher) {
   const titulo = jaTem ? `✅ ${rotulo} (trocar)` : `📷 ${rotulo}`;
