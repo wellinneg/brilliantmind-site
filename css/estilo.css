@@ -1095,6 +1095,20 @@ body {
 .rodape__links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; }
 .rodape__links a { color: var(--cinza-claro); text-underline-offset: 3px; }
 .rodape__links a:hover { color: var(--lime); }
+.rodape__redes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.rodape__redes a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(244, 247, 245, 0.2);
+  border-radius: 999px;
+  color: var(--branco);
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.rodape__redes a:hover { color: var(--lime); border-color: var(--lime); }
+.rodape__redes svg { width: 1.1rem; height: 1.1rem; }
 
 /* aceite da política de privacidade (formulário e carrinho) */
 .form-solicitacao__aceite {
