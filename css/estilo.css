@@ -69,7 +69,7 @@ body {
 }
 .topo__marca span { color: var(--lime); }
 
-.topo__nav { display: flex; gap: 2.5rem; }
+.topo__nav { display: flex; align-items: center; gap: 2.5rem; }
 .topo__nav a {
   color: var(--branco);
   text-decoration: none;
@@ -958,6 +958,7 @@ body {
     left: 0;
     right: 0;
     flex-direction: column;
+    align-items: stretch;
     gap: 0;
     padding: 0.5rem clamp(1.5rem, 5vw, 4rem) 1rem;
     background: rgba(10, 25, 30, 0.97);
@@ -1095,8 +1096,8 @@ body {
 .rodape__links { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; }
 .rodape__links a { color: var(--cinza-claro); text-underline-offset: 3px; }
 .rodape__links a:hover { color: var(--lime); }
-.rodape__redes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.rodape__redes a {
+.redes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.redes a {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -1107,8 +1108,38 @@ body {
   text-decoration: none;
   transition: color 0.2s, border-color 0.2s;
 }
-.rodape__redes a:hover { color: var(--lime); border-color: var(--lime); }
-.rodape__redes svg { width: 1.1rem; height: 1.1rem; }
+.redes a:hover { color: var(--lime); border-color: var(--lime); }
+.redes svg { width: 1.1rem; height: 1.1rem; flex: none; }
+
+/* redes na barra do topo: mesmo botão do rodapé, só o ícone em telas médias */
+.topo .redes a {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+  letter-spacing: normal;
+  text-transform: none;
+  opacity: 1;
+}
+.topo .redes a:hover { color: var(--lime); }
+@media (min-width: 641px) and (max-width: 1180px) {
+  .topo__nav { gap: 1.5rem; }
+  .topo .redes { flex-wrap: nowrap; gap: 0.4rem; }
+  .topo .redes a { padding: 0.5rem; }
+  .topo .redes span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+/* sem espaço na barra: as redes ficam só no rodapé */
+@media (min-width: 641px) and (max-width: 860px) {
+  .topo .redes { display: none; }
+}
+@media (max-width: 640px) {
+  .topo .redes { padding-top: 1rem; }
+  .topo .redes a { padding: 0.55rem 0.9rem; border: 1px solid rgba(244, 247, 245, 0.2); }
+}
 
 /* aceite da política de privacidade (formulário e carrinho) */
 .form-solicitacao__aceite {
