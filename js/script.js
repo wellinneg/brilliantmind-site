@@ -184,7 +184,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 3.600', sufixo: '/ano' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 5.900', sufixo: '/ano' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
     mensal: {
       tiers: [
@@ -192,7 +192,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 360', sufixo: '/mês' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 590', sufixo: '/mês' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
   },
   nfse: {
@@ -202,7 +202,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 2.160', sufixo: '/ano' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 3.540', sufixo: '/ano' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
     mensal: {
       tiers: [
@@ -210,7 +210,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 216', sufixo: '/mês' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 354', sufixo: '/mês' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
   },
   fiscal: {
@@ -235,7 +235,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 5.490', sufixo: '/ano' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 8.990', sufixo: '/ano' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
     mensal: {
       tiers: [
@@ -244,7 +244,7 @@ const precos = {
         { nome: 'Profissional', limite: 'até 50 CNPJs', valor: 'R$ 549', sufixo: '/mês' },
         { nome: 'Corporativo', limite: 'até 100 CNPJs', valor: 'R$ 899', sufixo: '/mês' },
       ],
-      nota: 'Preço com descontos exclusivos de lançamento. A partir de 30/11/2026, os preços serão reajustados.',
+      nota: 'Preço com descontos exclusivos de lançamento, válido até 30/06/2027. Depois dessa data, os preços serão reajustados.',
     },
   },
   emissor: {
